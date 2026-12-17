@@ -1,0 +1,118 @@
+RISK SUMMARY - generated 2026-12-16
+Source file: loans_clean.csv
+Rule: open loans that are Late 31-120, or grade E-G with PTI > 15%
+Open loans checked: 176,075
+High-risk open loans: 4,708
+Funded amount at risk: $86,340,000
+
+BY SEVERITY
+Late 31-120 AND grade E-G with PTI>15%: 111 loans, $2,351,200
+Late 31-120: 3,063 loans, $50,495,775
+Grade E-G with PTI>15% (not late 31-120): 1,534 loans, $33,493,025
+
+BY STATE (all)
+CA: 627 loans, $11,524,525 (13.3% of amount at risk)
+NY: 436 loans, $7,611,875 (8.8% of amount at risk)
+TX: 393 loans, $7,363,000 (8.5% of amount at risk)
+FL: 383 loans, $6,673,900 (7.7% of amount at risk)
+NJ: 161 loans, $3,174,500 (3.7% of amount at risk)
+IL: 166 loans, $3,098,350 (3.6% of amount at risk)
+GA: 140 loans, $2,787,300 (3.2% of amount at risk)
+OH: 133 loans, $2,619,225 (3.0% of amount at risk)
+NC: 154 loans, $2,572,150 (3.0% of amount at risk)
+PA: 148 loans, $2,529,525 (2.9% of amount at risk)
+VA: 117 loans, $2,329,200 (2.7% of amount at risk)
+MI: 115 loans, $1,993,950 (2.3% of amount at risk)
+MD: 105 loans, $1,976,025 (2.3% of amount at risk)
+AZ: 109 loans, $1,957,225 (2.3% of amount at risk)
+MA: 111 loans, $1,912,875 (2.2% of amount at risk)
+CO: 86 loans, $1,708,275 (2.0% of amount at risk)
+IN: 91 loans, $1,674,400 (1.9% of amount at risk)
+WA: 88 loans, $1,569,875 (1.8% of amount at risk)
+NV: 80 loans, $1,489,775 (1.7% of amount at risk)
+MN: 79 loans, $1,472,475 (1.7% of amount at risk)
+TN: 77 loans, $1,376,400 (1.6% of amount at risk)
+MO: 78 loans, $1,350,625 (1.6% of amount at risk)
+CT: 65 loans, $1,246,000 (1.4% of amount at risk)
+WI: 66 loans, $1,167,200 (1.4% of amount at risk)
+LA: 58 loans, $1,144,475 (1.3% of amount at risk)
+AL: 67 loans, $1,143,925 (1.3% of amount at risk)
+SC: 60 loans, $1,116,125 (1.3% of amount at risk)
+OR: 50 loans, $1,059,525 (1.2% of amount at risk)
+OK: 54 loans, $1,017,275 (1.2% of amount at risk)
+AR: 51 loans, $887,125 (1.0% of amount at risk)
+KS: 43 loans, $800,550 (0.9% of amount at risk)
+KY: 38 loans, $676,925 (0.8% of amount at risk)
+MS: 33 loans, $577,625 (0.7% of amount at risk)
+NM: 26 loans, $541,000 (0.6% of amount at risk)
+HI: 25 loans, $527,675 (0.6% of amount at risk)
+UT: 21 loans, $404,850 (0.5% of amount at risk)
+RI: 22 loans, $369,775 (0.4% of amount at risk)
+AK: 13 loans, $362,750 (0.4% of amount at risk)
+NE: 19 loans, $349,900 (0.4% of amount at risk)
+MT: 12 loans, $287,800 (0.3% of amount at risk)
+SD: 16 loans, $282,350 (0.3% of amount at risk)
+ND: 14 loans, $270,125 (0.3% of amount at risk)
+ME: 13 loans, $247,900 (0.3% of amount at risk)
+WV: 13 loans, $227,000 (0.3% of amount at risk)
+WY: 10 loans, $198,450 (0.2% of amount at risk)
+ID: 14 loans, $186,900 (0.2% of amount at risk)
+NH: 11 loans, $169,500 (0.2% of amount at risk)
+DE: 6 loans, $110,600 (0.1% of amount at risk)
+DC: 4 loans, $105,000 (0.1% of amount at risk)
+VT: 7 loans, $96,225 (0.1% of amount at risk)
+
+BY GRADE
+A: 175 loans, $2,714,525 (3.1% of amount at risk)
+B: 651 loans, $9,833,850 (11.4% of amount at risk)
+C: 1,033 loans, $16,778,000 (19.4% of amount at risk)
+D: 799 loans, $13,810,000 (16.0% of amount at risk)
+E: 1,407 loans, $29,018,325 (33.6% of amount at risk)
+F: 473 loans, $10,429,100 (12.1% of amount at risk)
+G: 170 loans, $3,756,200 (4.4% of amount at risk)
+
+BY STATUS
+Late (31-120 days): 3,174 loans, $52,846,975 (61.2% of amount at risk)
+Current: 1,473 loans, $32,138,350 (37.2% of amount at risk)
+In Grace Period: 45 loans, $1,035,600 (1.2% of amount at risk)
+Late (16-30 days): 16 loans, $319,075 (0.4% of amount at risk)
+
+============================================================
+PROMPT FOR AN LLM (paste everything below)
+============================================================
+You are a credit-risk analyst writing the weekly delinquency alert for loan officers.
+Use only the figures below, exactly as shown. Do not calculate new figures or invent causes.
+
+High-risk rule: an open loan is flagged if it is Late 31-120 days, or grade E-G with payment-to-income (installment x 12 / annual income) above 15%.
+Amount at risk = original funded amount, not the outstanding balance.
+
+Total flagged: 4,708 loans, $86,340,000 (out of 176,075 open loans).
+
+By status:
+Late (31-120 days): 3,174 loans, $52,846,975 (61.2% of amount at risk)
+Current: 1,473 loans, $32,138,350 (37.2% of amount at risk)
+In Grace Period: 45 loans, $1,035,600 (1.2% of amount at risk)
+Late (16-30 days): 16 loans, $319,075 (0.4% of amount at risk)
+
+By grade:
+A: 175 loans, $2,714,525 (3.1% of amount at risk)
+B: 651 loans, $9,833,850 (11.4% of amount at risk)
+C: 1,033 loans, $16,778,000 (19.4% of amount at risk)
+D: 799 loans, $13,810,000 (16.0% of amount at risk)
+E: 1,407 loans, $29,018,325 (33.6% of amount at risk)
+F: 473 loans, $10,429,100 (12.1% of amount at risk)
+G: 170 loans, $3,756,200 (4.4% of amount at risk)
+
+Top 10 states by amount at risk:
+CA: 627 loans, $11,524,525 (13.3% of amount at risk)
+NY: 436 loans, $7,611,875 (8.8% of amount at risk)
+TX: 393 loans, $7,363,000 (8.5% of amount at risk)
+FL: 383 loans, $6,673,900 (7.7% of amount at risk)
+NJ: 161 loans, $3,174,500 (3.7% of amount at risk)
+IL: 166 loans, $3,098,350 (3.6% of amount at risk)
+GA: 140 loans, $2,787,300 (3.2% of amount at risk)
+OH: 133 loans, $2,619,225 (3.0% of amount at risk)
+NC: 154 loans, $2,572,150 (3.0% of amount at risk)
+PA: 148 loans, $2,529,525 (2.9% of amount at risk)
+
+Write: a one-line headline, three key concentrations (state, grade, status) and three actions for loan officers this week, in under 150 words. End with one line noting that amounts are original funding, not outstanding balances.
